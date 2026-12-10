@@ -1,6 +1,7 @@
 .PHONY: install run debug clean lint lint-strict
 
-export UV_CACHE_DIR := $(CURDIR)/.uv-cache
+export UV_CACHE_DIR ?= $(CURDIR)/.uv-cache
+export HF_HOME ?= $(CURDIR)/.hf-cache
 
 install:
 	uv sync
